@@ -1,0 +1,17 @@
+# ~/.codex/config.toml — drive Codex CLI on Kimi K3 through BharatRouter.
+# Recent Codex CLI speaks the OpenAI *Responses* API; BharatRouter serves
+# /v1/responses, so point Codex straight at the gateway.
+#
+#   export BHARATROUTER_API_KEY="br-..."
+#   codex
+#
+# Requires your Moonshot key saved on the BharatRouter dashboard (BYOK).
+
+model = "kimi-k3"
+model_provider = "bharatrouter"
+
+[model_providers.bharatrouter]
+name = "BharatRouter"
+base_url = "https://api.bharatrouter.com/v1"
+wire_api = "responses"
+env_key = "BHARATROUTER_API_KEY"
