@@ -60,6 +60,16 @@ export BHARATROUTER_MODEL=<any-model-id-from-the-catalog>
 | 11 | [Use Claude through BharatRouter](recipes/11-use-claude) | Call Claude on the platform key or via BYOK; wire Claude Code in as an MCP agent | [↗](https://bharatrouter.com/cookbook/claude-with-bharatrouter) |
 | 12 | [Run a coding agent on GLM (one command)](recipes/12-glm-coding-agent) | One-command OpenCode + GLM-4.6 install — governed, metered, with a first query on launch | [↗](https://bharatrouter.com/blog/zero-to-glm) |
 
+## Benchmarks
+
+Reproducible, execution-scored benchmarks — the exact setup, dated prices, and raw results
+behind the blog numbers. Nothing hand-tuned; scoring is deterministic, not vibes.
+
+| Benchmark | What it measures |
+|---|---|
+| [GLM vs Frontier](benchmarks/glm-vs-frontier) | Coding pass-rate + cost: GLM (and a GLM consensus) vs frontier models |
+| [Quality × Cost](benchmarks/quality-vs-cost) | 5-axis quality **and ₹-per-correct-answer** across GPT-5.6 Sol, Claude Fable 5, Kimi K3 — full harness at [`br-model-eval`](https://github.com/bharatrouter/br-model-eval) |
+
 ## BharatRouter-specific request fields
 
 These ride on a normal chat-completions request and are stripped before forwarding upstream:

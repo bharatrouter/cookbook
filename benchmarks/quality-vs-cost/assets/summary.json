@@ -1,0 +1,435 @@
+{
+  "tag": "merged-v2",
+  "at": "2026-07-18T00:31:56.019Z",
+  "models": [
+    "gpt-5.6-sol",
+    "claude-fable-5",
+    "kimi-k3"
+  ],
+  "axes": [
+    "indic",
+    "ifeval",
+    "coding",
+    "needle",
+    "math"
+  ],
+  "cells": {
+    "gpt-5.6-sol|indic": {
+      "model": "gpt-5.6-sol",
+      "axis": "indic",
+      "n": 60,
+      "items": 60,
+      "accuracy": 0.95,
+      "ci_lo": 0.863,
+      "ci_hi": 0.9829,
+      "passAt1": 0.95,
+      "passAtK": 0.95,
+      "flakyItems": 0,
+      "costINR": 10.481,
+      "inrPerCorrect": 0.184,
+      "medTtftMs": 40508,
+      "medTotalMs": 40561,
+      "medDecodeTokPerSec": 205,
+      "medOutTok": 6,
+      "medReasoningTok": 0,
+      "failures": {},
+      "providerSplit": {
+        "openai": 60
+      },
+      "errors": 0
+    },
+    "gpt-5.6-sol|ifeval": {
+      "model": "gpt-5.6-sol",
+      "axis": "ifeval",
+      "n": 20,
+      "items": 20,
+      "accuracy": 1,
+      "ci_lo": 0.8389,
+      "ci_hi": 1,
+      "passAt1": 1,
+      "passAtK": 1,
+      "flakyItems": 0,
+      "costINR": 26.23,
+      "inrPerCorrect": 1.311,
+      "medTtftMs": 91140,
+      "medTotalMs": 94075,
+      "medDecodeTokPerSec": 40.7,
+      "medOutTok": 137,
+      "medReasoningTok": 30,
+      "failures": {},
+      "providerSplit": {
+        "openai": 20
+      },
+      "errors": 0
+    },
+    "gpt-5.6-sol|coding": {
+      "model": "gpt-5.6-sol",
+      "axis": "coding",
+      "n": 80,
+      "items": 80,
+      "accuracy": 0.95,
+      "ci_lo": 0.8784,
+      "ci_hi": 0.9804,
+      "passAt1": 0.95,
+      "passAtK": 0.95,
+      "flakyItems": 0,
+      "costINR": 44.368,
+      "inrPerCorrect": 0.584,
+      "medTtftMs": 35089,
+      "medTotalMs": 36992,
+      "medDecodeTokPerSec": 91.3,
+      "medOutTok": 128,
+      "medReasoningTok": 0,
+      "failures": {},
+      "providerSplit": {
+        "openai": 80
+      },
+      "errors": 0
+    },
+    "gpt-5.6-sol|needle": {
+      "model": "gpt-5.6-sol",
+      "axis": "needle",
+      "n": 15,
+      "items": 15,
+      "accuracy": 1,
+      "ci_lo": 0.7961,
+      "ci_hi": 1,
+      "passAt1": 1,
+      "passAtK": 1,
+      "flakyItems": 0,
+      "costINR": 125.513,
+      "inrPerCorrect": 8.368,
+      "medTtftMs": 28252,
+      "medTotalMs": 28284,
+      "medDecodeTokPerSec": 250.2,
+      "medOutTok": 8,
+      "medReasoningTok": 0,
+      "failures": {},
+      "providerSplit": {
+        "openai": 15
+      },
+      "errors": 0
+    },
+    "gpt-5.6-sol|math": {
+      "model": "gpt-5.6-sol",
+      "axis": "math",
+      "n": 15,
+      "items": 15,
+      "accuracy": 0.8667,
+      "ci_lo": 0.6212,
+      "ci_hi": 0.9626,
+      "passAt1": 0.8667,
+      "passAtK": 0.8667,
+      "flakyItems": 0,
+      "costINR": 52.996,
+      "inrPerCorrect": 4.077,
+      "medTtftMs": 121728,
+      "medTotalMs": 125019,
+      "medDecodeTokPerSec": 196.2,
+      "medOutTok": 1229,
+      "medReasoningTok": 806,
+      "failures": {
+        "timeout": 2
+      },
+      "providerSplit": {
+        "openai": 14
+      },
+      "errors": 2
+    },
+    "claude-fable-5|indic": {
+      "model": "claude-fable-5",
+      "axis": "indic",
+      "n": 60,
+      "items": 60,
+      "accuracy": 0.7667,
+      "ci_lo": 0.6456,
+      "ci_hi": 0.8556,
+      "passAt1": 0.7667,
+      "passAtK": 0.7667,
+      "flakyItems": 0,
+      "costINR": 59.203,
+      "inrPerCorrect": 1.287,
+      "medTtftMs": 35050,
+      "medTotalMs": 38371,
+      "medDecodeTokPerSec": 75.8,
+      "medOutTok": 156,
+      "medReasoningTok": 0,
+      "failures": {
+        "empty": 11
+      },
+      "providerSplit": {
+        "anthropic": 60
+      },
+      "errors": 0
+    },
+    "claude-fable-5|ifeval": {
+      "model": "claude-fable-5",
+      "axis": "ifeval",
+      "n": 20,
+      "items": 20,
+      "accuracy": 0.95,
+      "ci_lo": 0.7639,
+      "ci_hi": 0.9911,
+      "passAt1": 0.95,
+      "passAtK": 0.95,
+      "flakyItems": 0,
+      "costINR": 59.936,
+      "inrPerCorrect": 3.155,
+      "medTtftMs": 93880,
+      "medTotalMs": 108925,
+      "medDecodeTokPerSec": 70.2,
+      "medOutTok": 488,
+      "medReasoningTok": 0,
+      "failures": {
+        "empty": 1
+      },
+      "providerSplit": {
+        "anthropic": 20
+      },
+      "errors": 0
+    },
+    "claude-fable-5|coding": {
+      "model": "claude-fable-5",
+      "axis": "coding",
+      "n": 80,
+      "items": 80,
+      "accuracy": 0.9,
+      "ci_lo": 0.8149,
+      "ci_hi": 0.9485,
+      "passAt1": 0.9,
+      "passAtK": 0.9,
+      "flakyItems": 0,
+      "costINR": 87.546,
+      "inrPerCorrect": 1.216,
+      "medTtftMs": 34549,
+      "medTotalMs": 36878,
+      "medDecodeTokPerSec": 92.4,
+      "medOutTok": 183,
+      "medReasoningTok": 0,
+      "failures": {
+        "content_filter": 4
+      },
+      "providerSplit": {
+        "anthropic": 80
+      },
+      "errors": 0
+    },
+    "claude-fable-5|needle": {
+      "model": "claude-fable-5",
+      "axis": "needle",
+      "n": 15,
+      "items": 15,
+      "accuracy": 0.9333,
+      "ci_lo": 0.7018,
+      "ci_hi": 0.9881,
+      "passAt1": 0.9333,
+      "passAtK": 0.9333,
+      "flakyItems": 0,
+      "costINR": 458.813,
+      "inrPerCorrect": 32.772,
+      "medTtftMs": 28572,
+      "medTotalMs": 28831,
+      "medDecodeTokPerSec": 13.6,
+      "medOutTok": 11,
+      "medReasoningTok": 0,
+      "failures": {
+        "content_filter": 1
+      },
+      "providerSplit": {
+        "anthropic": 15
+      },
+      "errors": 0
+    },
+    "claude-fable-5|math": {
+      "model": "claude-fable-5",
+      "axis": "math",
+      "n": 15,
+      "items": 15,
+      "accuracy": 0.8667,
+      "ci_lo": 0.6212,
+      "ci_hi": 0.9626,
+      "passAt1": 0.8667,
+      "passAtK": 0.8667,
+      "flakyItems": 0,
+      "costINR": 102.08,
+      "inrPerCorrect": 7.852,
+      "medTtftMs": 114034,
+      "medTotalMs": 116928,
+      "medDecodeTokPerSec": 207.2,
+      "medOutTok": 1030,
+      "medReasoningTok": 0,
+      "failures": {
+        "timeout": 2
+      },
+      "providerSplit": {
+        "anthropic": 15
+      },
+      "errors": 2
+    },
+    "kimi-k3|indic": {
+      "model": "kimi-k3",
+      "axis": "indic",
+      "n": 60,
+      "items": 60,
+      "accuracy": 0.9,
+      "ci_lo": 0.7985,
+      "ci_hi": 0.9534,
+      "passAt1": 0.9,
+      "passAtK": 0.9,
+      "flakyItems": 0,
+      "costINR": 45.411,
+      "inrPerCorrect": 0.841,
+      "medTtftMs": 30632,
+      "medTotalMs": 39673,
+      "medDecodeTokPerSec": 40.2,
+      "medOutTok": 294,
+      "medReasoningTok": 171,
+      "failures": {
+        "empty": 2
+      },
+      "providerSplit": {
+        "moonshot": 60
+      },
+      "errors": 0
+    },
+    "kimi-k3|ifeval": {
+      "model": "kimi-k3",
+      "axis": "ifeval",
+      "n": 20,
+      "items": 20,
+      "accuracy": 0.95,
+      "ci_lo": 0.7639,
+      "ci_hi": 0.9911,
+      "passAt1": 0.95,
+      "passAtK": 0.95,
+      "flakyItems": 0,
+      "costINR": 34.73,
+      "inrPerCorrect": 1.828,
+      "medTtftMs": 74664,
+      "medTotalMs": 108187,
+      "medDecodeTokPerSec": 41.3,
+      "medOutTok": 1030,
+      "medReasoningTok": 613,
+      "failures": {
+        "empty": 1
+      },
+      "providerSplit": {
+        "moonshot": 20
+      },
+      "errors": 0
+    },
+    "kimi-k3|coding": {
+      "model": "kimi-k3",
+      "axis": "coding",
+      "n": 80,
+      "items": 80,
+      "accuracy": 0.925,
+      "ci_lo": 0.8459,
+      "ci_hi": 0.9652,
+      "passAt1": 0.925,
+      "passAtK": 0.925,
+      "flakyItems": 0,
+      "costINR": 78.264,
+      "inrPerCorrect": 1.058,
+      "medTtftMs": 28328,
+      "medTotalMs": 35171,
+      "medDecodeTokPerSec": 51.8,
+      "medOutTok": 341,
+      "medReasoningTok": 169,
+      "failures": {
+        "truncated": 2,
+        "error": 1
+      },
+      "providerSplit": {
+        "moonshot": 80
+      },
+      "errors": 1
+    },
+    "kimi-k3|needle": {
+      "model": "kimi-k3",
+      "axis": "needle",
+      "n": 15,
+      "items": 15,
+      "accuracy": 1,
+      "ci_lo": 0.7961,
+      "ci_hi": 1,
+      "passAt1": 1,
+      "passAtK": 1,
+      "flakyItems": 0,
+      "costINR": 77.036,
+      "inrPerCorrect": 5.136,
+      "medTtftMs": 26795,
+      "medTotalMs": 27582,
+      "medDecodeTokPerSec": 56.5,
+      "medOutTok": 76,
+      "medReasoningTok": 55,
+      "failures": {},
+      "providerSplit": {
+        "moonshot": 15
+      },
+      "errors": 0
+    },
+    "kimi-k3|math": {
+      "model": "kimi-k3",
+      "axis": "math",
+      "n": 15,
+      "items": 15,
+      "accuracy": 0.8667,
+      "ci_lo": 0.6212,
+      "ci_hi": 0.9626,
+      "passAt1": 0.8667,
+      "passAtK": 0.8667,
+      "flakyItems": 0,
+      "costINR": 116.209,
+      "inrPerCorrect": 8.939,
+      "medTtftMs": 88501,
+      "medTotalMs": 431158,
+      "medDecodeTokPerSec": 39.6,
+      "medOutTok": 3548,
+      "medReasoningTok": 3116,
+      "failures": {
+        "timeout": 1,
+        "truncated": 1
+      },
+      "providerSplit": {
+        "moonshot": 15
+      },
+      "errors": 1
+    }
+  },
+  "overall": {
+    "gpt-5.6-sol": {
+      "n": 190,
+      "accuracy": 0.9526,
+      "ci_lo": 0.9124,
+      "ci_hi": 0.9749,
+      "costINR": 259.59,
+      "inrPerCorrect": 1.434,
+      "medTtftMs": 40487,
+      "medDecodeTokPerSec": 119.9,
+      "errors": 2
+    },
+    "claude-fable-5": {
+      "n": 190,
+      "accuracy": 0.8632,
+      "ci_lo": 0.807,
+      "ci_hi": 0.9049,
+      "costINR": 767.58,
+      "inrPerCorrect": 4.68,
+      "medTtftMs": 35857,
+      "medDecodeTokPerSec": 85.4,
+      "errors": 2
+    },
+    "kimi-k3": {
+      "n": 190,
+      "accuracy": 0.9211,
+      "ci_lo": 0.8738,
+      "ci_hi": 0.9516,
+      "costINR": 351.65,
+      "inrPerCorrect": 2.009,
+      "medTtftMs": 30886,
+      "medDecodeTokPerSec": 45.9,
+      "errors": 2
+    }
+  }
+}
