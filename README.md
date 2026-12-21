@@ -53,7 +53,7 @@ export BHARATROUTER_MODEL=<any-model-id-from-the-catalog>
 | 04 | [Keep prompts in India](recipes/04-india-only) | `data_policy: "india_only"` — fail closed, never route offshore | [↗](https://bharatrouter.com/cookbook/india-only) |
 | 05 | [Handle PII (DPDP)](recipes/05-dpdp-pii) | Residency + zero-retention + client-side redaction | [↗](https://bharatrouter.com/cookbook/dpdp-pii) |
 | 06 | [Hindi / Indic chatbot](recipes/06-indic-chatbot) | Indian-language chat on India-resident routes | [↗](https://bharatrouter.com/cookbook/indic-models) |
-| 07 | [Bring your own key](recipes/07-byok) | Ride your own provider account & rates via `upstream_key` | [↗](https://bharatrouter.com/cookbook/byok) |
+| 07 | [Bring your own key](recipes/07-byok) | List CoreWeave models with a saved key or send `upstream_key` per request | [↗](https://bharatrouter.com/cookbook/byok) |
 | 08 | [Wire an agent (MCP)](recipes/08-mcp-agent) | Connect any MCP agent to one governed endpoint | [↗](https://bharatrouter.com/cookbook/mcp-agent) |
 | 09 | [Stream tokens + exact ₹ cost](recipes/09-streaming-cost) | Streaming with per-call INR usage accounting | [↗](https://bharatrouter.com/cookbook/streaming-usage) |
 | 10 | [Sangam consensus](recipes/10-sangam-consensus) | A panel answers in parallel; a synthesizer reconciles one best answer | [↗](https://bharatrouter.com/cookbook/sangam-consensus) |
